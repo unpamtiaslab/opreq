@@ -1,8 +1,8 @@
 ⚠️ Pendaftaran telah ditutup
 
 Last updated:
-  WIB (UTC+7): 2026-12-09 21:03:51
-  WITA (UTC+8): 2026-12-09 22:03:51
-  WIT (UTC+9): 2026-12-09 23:03:51
+  WIB (UTC+7): 2026-12-10 12:24:14
+  WITA (UTC+8): 2026-12-10 13:24:14
+  WIT (UTC+9): 2026-12-10 14:24:14
 
 Deadline passed: true
