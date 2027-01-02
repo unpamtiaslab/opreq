@@ -1,8 +1,8 @@
 ⚠️ Pendaftaran telah ditutup
 
 Last updated:
-  WIB (UTC+7): 2027-01-02 18:53:46
-  WITA (UTC+8): 2027-01-02 19:53:46
-  WIT (UTC+9): 2027-01-02 20:53:46
+  WIB (UTC+7): 2027-01-03 00:47:28
+  WITA (UTC+8): 2027-01-03 01:47:28
+  WIT (UTC+9): 2027-01-03 02:47:28
 
 Deadline passed: true
